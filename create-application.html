@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Kindergarten</title>
+</head>
+<body>
+    <header>
+        <ul class="ul_list">
+            <li class="li_item"><a href="index.html" class="li_item">Главная</a></li>
+            <li class="li_item"><a href="registration.html" class="li_item">Регистрация</a></li>
+            <li class="li_item"><a href="authorization.html" class="li_item">Авторизация</a></li>
+            <li class="li_item"><a href="create-application.html" class="li_item">Создание заявки</a></li>
+            <li class="li_item"><a href="application.html" class="li_item">Просмотр своих заявок</a></li>
+            <li class="li_item"><a href="admin.html" class="li_item">Админ панель с заявками</a></li>
+        </ul>
+    </header>
+    <main>
+        <div class="registration">
+            <h2 class="registration_text">Записаться на экскурсию</h2>
+        </div>
+        <div class="container">
+        <form action="#" class="form">
+            <p class="one_text">Оставьте свой номер</p>
+            <p class="two_text">И мы перезвоним вам</p>
+
+          <label for="text" class="form_label"> Ваше имя: </label>
+          <input
+            class="form_input"
+            type="text"
+            id="text"
+            name="text"
+            placeholder="Введите ваше имя"
+            required
+          >
+
+          <label for="tel" class="form_label"> Телефон: </label>
+          <input
+            class="form_input"
+            type="tel"
+            pattern="[0-11]*"
+            id="tel"
+            name="tel"
+            placeholder="Введите номер телефона"
+            required
+          >
+
+            <div class="form_button">
+            <button type="submit">Отправить</button>
+          </div>
+          </form>
+          </div>
+    </main>
+    <footer>
+        <p> &copy;2026 Kindergarten</p>
+    </footer>
+</body>
+</html>

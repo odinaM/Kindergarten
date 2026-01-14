@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Kindergarten</title>
+</head>
+<body>
+    <header>
+        <ul class="ul_list">
+            <li class="li_item"><a href="index.html" class="li_item">Главная</a></li>
+            <li class="li_item"><a href="registration.html" class="li_item">Регистрация</a></li>
+            <li class="li_item"><a href="authorization.html" class="li_item">Авторизация</a></li>
+            <li class="li_item"><a href="create-application.html" class="li_item">Создание заявки</a></li>
+            <li class="li_item"><a href="application.html" class="li_item">Просмотр своих заявок</a></li>
+            <li class="li_item"><a href="admin.html" class="li_item">Админ панель с заявками</a></li>
+        </ul>
+    </header>
+    <main>
+        <div class="container">
+        <form action="#" class="form">
+          <label for="first" class="form_label"> Логин: </label>
+          <input
+            class="form_input"
+            type="text"
+            id="first"
+            name="first"
+            placeholder="Введите логин"
+            required
+          >
+
+          <label for="password" class="form_label"> Пароль: </label>
+          <input
+            class="form_input"
+            type="password"
+            id="password"
+            name="password"
+            placeholder="Введите пароль"
+            required
+          >
+
+          <div class="chec">
+            <input class="inp-checkbox" type="checkbox" id="agree-terms" required>
+                <p class="p-checkbox">Запонмить меня на этом компьютере</p>
+            </div>
+
+            <div class="form_button">
+            <button type="submit">Войти</button>
+          </div>
+          </form>
+          </div>
+    </main>
+    <footer>
+        <p> &copy;2026 Kindergarten</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,343 @@
+*,
+::after,
+::before {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100%;
+    margin: 0 auto;
+    padding: 0;
+    font-family: "Montserrat";
+}
+
+.ul_list {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    padding-top: 15px;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+}
+
+.li_item {
+    color: black;
+    list-style: none;
+    cursor: pointer;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.li_item:hover {
+    color: rgb(61, 147, 218);
+}
+
+.logo {
+    display: flex;
+    justify-content: center;
+    height: 200px;
+}
+
+.text {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0 15px;
+}
+
+main {
+    min-height: 600px;
+}
+
+.main_re {
+    min-height: 700px;
+}
+
+.main_text {
+    text-align: center;
+    font-weight: 600;
+    font-size: 20px;
+    padding-bottom: 20px;
+}
+
+.main_info {
+    width: 100%;
+    font-size: 16px;
+    text-align: center;
+    padding-bottom: 20px;
+}
+
+footer {
+    border-top: 1px solid #000;
+    padding: 15px 0;
+    text-align: center;
+    background: #f8f9fa;
+    font-size: 14px;
+    margin-top: auto;
+}
+
+/*registration*/
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100px;
+    padding: 15px;
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    max-width: 100%;
+    padding: 20px 15px;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.form_label {
+    font-weight: 400;
+    padding: 10px 0;
+    font-size: 16px;
+    width: 100%;
+    text-align: left;
+}
+
+.form_input {
+    font-size: 16px;
+    width: 100%;
+    font-weight: 300;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.form_button button {
+    padding: 12px;
+    width: 100%;
+    border-radius: 5px;
+    background-color: rgb(61, 147, 218);
+    margin-top: 20px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+    cursor: pointer;
+    color: white;
+}
+
+.form_button button:hover {
+    background-color: rgb(92, 177, 247);
+}
+
+/*authorization*/
+.chec {
+    display: flex;
+    gap: 5px;
+    margin-top: 15px;
+    align-items: center;
+    width: 100%;
+}
+
+.inp-checkbox {
+    width: 15px;
+    height: 15px;
+}
+
+.p-checkbox {
+    text-align: left;
+    font-size: 14px;
+}
+
+/*create-application*/
+.registration h2 {
+    margin: 0 auto;
+    font-size: 22px;
+    font-weight: 500;
+    text-align: center;
+}
+
+.one_text {
+    font-size: 18px;
+    font-weight: 400;
+}
+
+.two_text {
+    font-size: 16px;
+    font-weight: 300;
+}
+
+/*application*/
+.table-container {
+    display: flex;
+    justify-content: center;
+    padding: 0 10px;
+    overflow-x: auto;
+}
+
+table {
+    border-collapse: collapse;
+    margin: 15px 0;
+    width: 100%;
+    max-width: 100%;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    font-size: 14px;
+}
+
+th,
+td {
+    border: 1px solid #c4bfbf;
+    padding: 8px 5px;
+    text-align: center;
+    word-break: break-word;
+    /*автоматический переход текста*/
+}
+
+th {
+    background-color: #c5def2;
+    font-weight: 500;
+    font-size: 14px;
+}
+
+td[colspan] {
+    background-color: #c5def2;
+    font-weight: 300;
+}
+
+/*Медиазапросы для адаптивности*/
+@media (min-width: 320px) {
+    .ul_list {
+        gap: 20px;
+    }
+
+    .li_item {
+        font-size: 16px;
+    }
+
+    .logo {
+        height: 250px;
+    }
+
+    .main_text {
+        font-size: 20px;
+    }
+
+    .main_info {
+        font-size: 18px;
+    }
+
+    .form {
+        padding: 25px 20px;
+    }
+
+    .form_label {
+        font-size: 17px;
+    }
+
+    .registration_text {
+        font-size: 16px;
+    }
+
+    table {
+        font-size: 11px;
+    }
+
+    th,
+    td {
+        padding: 10px 8px;
+    }
+}
+
+@media (min-width: 768px) {
+    .ul_list {
+        gap: 30px;
+        padding-top: 20px;
+        margin-bottom: 25px;
+    }
+
+    .logo {
+        height: 300px;
+    }
+
+    .main_text {
+        font-size: 28px;
+        padding-bottom: 30px;
+    }
+
+    .main_info {
+        font-size: 22px;
+        max-width: 700px;
+        margin: 0 auto;
+        padding-bottom: 30px;
+    }
+
+    main {
+        height: auto;
+        min-height: 610px;
+    }
+
+    .main_re {
+        min-height: 700px;
+    }
+
+    footer {
+        padding: 20px 0;
+    }
+
+    .form {
+        max-width: 450px;
+        padding: 30px;
+    }
+
+    .form_label {
+        padding: 15px;
+        font-size: 18px;
+    }
+
+    .form_input {
+        width: 300px;
+        padding: 12px;
+    }
+
+    .form_button button {
+        width: 250px;
+    }
+
+    .registration h2 {
+        font-size: 28px;
+    }
+
+    .one_text {
+        font-size: 24px;
+    }
+
+    .two_text {
+        font-size: 20px;
+    }
+
+    table {
+        max-width: 900px;
+        margin: 20px 0;
+        font-size: 16px;
+    }
+
+    th,
+    td {
+        padding: 12px;
+    }
+}
+
+@media (min-width: 1024px) {
+    .main_info {
+        max-width: 1000px;
+        font-size: 28px;
+    }
+
+    .logo {
+        height: 350px;
+    }
+}
