@@ -75,7 +75,6 @@ footer {
     text-align: center;
     background: #f8f9fa;
     font-size: 14px;
-    margin-top: auto;
 }
 
 /*registration*/
@@ -277,7 +276,7 @@ td[colspan] {
 
     main {
         height: auto;
-        min-height: 610px;
+        min-height: 780px;
     }
 
     .main_re {
